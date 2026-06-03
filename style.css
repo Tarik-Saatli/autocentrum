@@ -26,25 +26,23 @@ nav {
   position: fixed; top: 0; left: 0; right: 0; z-index: 100;
   background: #ffffff;
   height: 90px; display: flex; align-items: center;
-  padding: 0 40px;
-  box-shadow: 0 2px 12px rgba(0,0,0,0.07);
-  border-bottom: 1px solid var(--border);
+  padding: 0 48px;
 }
 .nav-inner { display: flex; align-items: center; justify-content: space-between; width: 100%; }
-.nav-logo { display: flex; align-items: center; gap: 10px; }
-.nav-logo svg { width: 32px; height: 32px; }
-.nav-logo-text { line-height: 1.1; }
-.nav-logo-text .top { font-size: 13px; font-weight: 800; color: #fff; letter-spacing: .06em; }
-.nav-logo-text .bottom { font-size: 10px; font-weight: 600; color: var(--orange); letter-spacing: .12em; text-transform: uppercase; }
-.nav-links { display: flex; align-items: center; gap: 32px; }
-.nav-links a { font-size: 14px; font-weight: 500; color: #555; transition: color .2s; white-space: nowrap; }
+.nav-logo { display: flex; align-items: center; gap: 14px; }
+.nav-logo svg { width: 44px; height: 44px; }
+.nav-logo-text { line-height: 1.15; }
+.nav-logo-text .top { font-size: 17px; font-weight: 800; color: #111; letter-spacing: .06em; }
+.nav-logo-text .bottom { font-size: 12px; font-weight: 700; color: var(--orange); letter-spacing: .14em; text-transform: uppercase; }
+.nav-links { display: flex; align-items: center; gap: 36px; }
+.nav-links a { font-size: 15px; font-weight: 500; color: #555; transition: color .2s; white-space: nowrap; }
 .nav-links a:hover { color: #111; }
-.nav-links a.active { color: #111; border-bottom: 2px solid var(--orange); padding-bottom: 2px; }
-.nav-right { display: flex; align-items: center; gap: 20px; }
-.nav-phone { display: flex; align-items: center; gap: 8px; color: #111; font-size: 14px; font-weight: 600; }
-.nav-phone span { font-size: 12px; color: #888; font-weight: 400; display: block; line-height: 1; }
-.nav-phone .number { font-size: 15px; font-weight: 700; line-height: 1; }
-.btn-wa { display: flex; align-items: center; gap: 8px; background: var(--orange); color: #fff; padding: 9px 18px; border-radius: 6px; font-size: 13px; font-weight: 600; transition: background .2s; white-space: nowrap; }
+.nav-links a.active { color: #111; border-bottom: 2px solid var(--orange); padding-bottom: 3px; }
+.nav-right { display: flex; align-items: center; gap: 24px; }
+.nav-phone { display: flex; align-items: center; gap: 10px; color: #111; font-size: 15px; font-weight: 600; }
+.nav-phone span { font-size: 13px; color: #999; font-weight: 400; display: block; line-height: 1; }
+.nav-phone .number { font-size: 17px; font-weight: 700; line-height: 1; color: #111; }
+.btn-wa { display: flex; align-items: center; gap: 8px; background: var(--orange); color: #fff; padding: 12px 22px; border-radius: 6px; font-size: 14px; font-weight: 600; transition: background .2s; white-space: nowrap; }
 .btn-wa:hover { background: var(--orange-hover); }
 
 /* ── HERO ── */
